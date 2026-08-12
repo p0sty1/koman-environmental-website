@@ -1,0 +1,8 @@
+# Local visual QA screenshots
+preview-*.png
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
